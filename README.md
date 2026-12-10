@@ -21,3 +21,19 @@ Actividades del módulo de Servicios de Red e Internet.
 | :--- | :--- |
 | [Actividad 1](./Tema1/Actividad1.md) | Instalación de Apache |
 | [Actividad 2](./Tema1/Actividad2.md) | Configuración básica de Apache|
+| [Actividad 3](./Tema1/Actividad3.md) | Directivas básicas |
+| [Actividad 4](./Tema1/Actividad4.md) | Directivas básicas|
+| [Actividad 5](./Tema1/Actividad5.md) | Directiva directory |
+| [Actividad 6](./Tema1/Actividad6.md) | Expresiones regulares |
+| [Actividad 7](./Tema1/Actividad7.md) | Reescritura|
+| [Actividad 8](./Tema1/Actividad8.md) | VirtualHost|
+| [Actividad 9](./Tema1/Actividad9.md) | Authentication |
+| [Actividad 9](./Tema1/Actividad9.1.md) | Authentication. Digest |
+| [Actividad 9](./Tema1/Actividad9.2.md) | Authentication. MySQL |
+
+## Tema 1- Trabajo trimestral
+
+| [Actividad 1](./Tema1/Trabajo_Trimestral.md) | Trabajo primer trimestre |
+
+
+
