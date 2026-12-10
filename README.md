@@ -28,8 +28,8 @@ Actividades del módulo de Servicios de Red e Internet.
 | [Actividad 7](./Tema1/Actividad7.md) | Reescritura|
 | [Actividad 8](./Tema1/Actividad8.md) | VirtualHost|
 | [Actividad 9](./Tema1/Actividad9.md) | Authentication |
-| [Actividad 9](./Tema1/Actividad9.1.md) | Authentication. Digest |
-| [Actividad 9](./Tema1/Actividad9.2.md) | Authentication. MySQL |
+| [Actividad 9.1](./Tema1/Actividad9.1.md) | Authentication. Digest |
+| [Actividad 9.2](./Tema1/Actividad9.2.md) | Authentication. MySQL |
 
 ## Tema 1- Trabajo trimestral
 
