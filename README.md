@@ -32,7 +32,7 @@ Actividades del módulo de Servicios de Red e Internet.
 
 ## Tema 1- Trabajo trimestral
 
-| [Actividad 1](./Tema1/Trabajo_Trimestral.md) | Trabajo primer trimestre |
+| [Trabajo Trimestral](./Tema1/Trabajo_Trimestral.md) | Trabajo primer trimestre |
 
 
 
